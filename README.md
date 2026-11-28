@@ -3,6 +3,11 @@
   <img src="assets/header-desktop.jpg" alt="Guilherme Ferreira Duarte — Desenvolvimento Full Stack em formação, com fotografia da Tower Bridge e referência aos estudos de inglês na Inglaterra" width="1200">
 </picture>
 
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/faixa-mobile.svg">
+  <img src="assets/faixa-desktop.svg" alt="Desenvolvimento Full Stack em formação · Aplicações web, APIs e cibersegurança · React, TypeScript, Node.js e Python · Prospect: tecnologia, desenvolvimento e marketing" width="1200">
+</picture>
+
 Estudo programação e desenvolvo projetos para colocar em prática o que aprendo. Tenho interesse em desenvolvimento web, APIs e cibersegurança.
 
 ## Sobre mim
