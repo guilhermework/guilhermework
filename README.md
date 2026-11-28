@@ -9,9 +9,66 @@ Estudo programação e desenvolvo projetos para colocar em prática o que aprend
 
 Estudo na Escola do Futuro e faço cursos pela DIO. Reúno aqui projetos de estudo e aplicações que venho desenvolvendo, incluindo sistemas web, APIs e e-commerce.
 
+## O que eu desenvolvo
+
+- **Interfaces** — sites, landing pages e telas responsivas.
+- **Sistemas web** — lojas virtuais, painéis e fluxos de atendimento.
+- **APIs e banco de dados** — serviços com Node.js e Python, com dados em MongoDB.
+- **Desenvolvimento Full Stack** — em formação, com estudos e interesse em cibersegurança.
+
 ## Tecnologias
 
 `JavaScript` · `TypeScript` · `HTML` · `CSS`
+
+**Interfaces** — `React` · `Vite` · `Tailwind CSS` · `Three.js`
+
+<picture><img src="https://skillicons.dev/icons?i=html,css,js,ts,react,vite,tailwind,threejs&theme=dark" height="40" alt="Ícones de HTML5, CSS3, JavaScript, TypeScript, React, Vite, Tailwind CSS e Three.js"></picture>
+
+**Back-end, APIs e dados** — `Node.js` · `Express` · `Fastify` · `Python` · `FastAPI` · `MongoDB`
+
+<picture><img src="https://skillicons.dev/icons?i=nodejs,express,py,fastapi,mongodb&theme=dark" height="40" alt="Ícones de Node.js, Express, Python, FastAPI e MongoDB"></picture>
+
+**Versionamento e publicação** — `Git` · `GitHub` · `Vercel`
+
+<picture><img src="https://skillicons.dev/icons?i=git,github,vercel&theme=dark" height="40" alt="Ícones de Git, GitHub e Vercel"></picture>
+
+<picture><img src="assets/divisor.svg" alt="" width="100%"></picture>
+
+## Projetos em destaque
+
+**[TokArena](https://github.com/vortexot/TokLive)** — plataforma de minigames 3D interativos para LIVEs do TikTok. A demonstração funciona com dados e eventos simulados.<br>
+`React` · `TypeScript` · `Three.js` — [Ver demonstração](https://vortexot.github.io/TokLive/)
+
+**[MV Multimarcas](https://github.com/vortexot/sistemaMV)** — loja virtual com catálogo, carrinho, pedidos, área do cliente e painel administrativo.<br>
+`React` · `TypeScript` · `FastAPI` · `MongoDB` — [Ver a vitrine](https://vortexot.github.io/sistemaMV/)
+
+**[Hospital São Lucas](https://github.com/vortexot/hospital)** — sistema de gestão hospitalar com atendimento, triagem, consulta médica e chamada em painel de TV.<br>
+`JavaScript` · `Node.js` · `Express`
+
+**[API de Fórmula 1](https://github.com/vortexot/formula1)** — API de equipes, pilotos e carros, criada nos estudos de Node.js.<br>
+`TypeScript` · `Node.js` · `Fastify`
+
+## Prospect
+
+<a href="https://prospect-site-tan.vercel.app">
+  <img src="assets/prospect-banner.svg" alt="Logo da Prospect" width="1200">
+</a>
+
+A Prospect é a minha empresa e uma das iniciativas que estou construindo.
+
+**Tecnologia, desenvolvimento e marketing para negócios que querem crescer no digital.**
+
+Trabalhamos com:
+
+- Desenvolvimento de websites.
+- Landing pages.
+- Sistemas e soluções digitais.
+- Marketing digital.
+- Estratégias para presença e crescimento online.
+
+[Conhecer o site da Prospect](https://prospect-site-tan.vercel.app) · [Ver o código do site](https://github.com/vortexot/prospect-site)
+
+<picture><img src="assets/divisor.svg" alt="" width="100%"></picture>
 
 ## Formação e certificados
 
