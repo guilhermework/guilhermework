@@ -65,7 +65,7 @@ Trabalhamos com:
 - Sistemas e soluções digitais.
 - Marketing digital.
 - Estratégias para presença e crescimento online.
-- Empresas do 0 ao 1: alavancagem para tirar o negócio do papel e fazê-lo avançar.
+- Empresas do 0 a 100: alavancagem para tirar o negócio do papel e fazê-lo avançar.
 
 [Conhecer o site da Prospect](https://prospect-site-tan.vercel.app) · [Ver o código do site](https://github.com/vortexot/prospect-site)
 
