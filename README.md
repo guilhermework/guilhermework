@@ -54,7 +54,7 @@ Estudo na Escola do Futuro e faço cursos pela DIO. Reúno aqui projetos de estu
   <img src="assets/prospect-banner.svg" alt="Logo da Prospect" width="1200">
 </a>
 
-A Prospect é a minha empresa e uma das iniciativas que estou construindo.
+A Prospect é a minha empresa. Ela já foi criada, e ainda estamos organizando alguns detalhes.
 
 **Tecnologia, desenvolvimento e marketing para negócios que querem crescer no digital.**
 
@@ -65,6 +65,7 @@ Trabalhamos com:
 - Sistemas e soluções digitais.
 - Marketing digital.
 - Estratégias para presença e crescimento online.
+- Empresas do 0 ao 1: alavancagem para tirar o negócio do papel e fazê-lo avançar.
 
 [Conhecer o site da Prospect](https://prospect-site-tan.vercel.app) · [Ver o código do site](https://github.com/vortexot/prospect-site)
 
@@ -79,6 +80,8 @@ Programação e desenvolvimento de aplicações, com estudos de Node.js, TypeScr
 **Escola do Futuro** — estudos em andamento.
 
 **Inglês** — curso na Inglaterra e certificado de proficiência.
+
+**Marketing digital** — curso de marketing digital.
 
 [Certificado de API](https://hermes.dio.me/certificates/XMK5XAEH.pdf) · [Certificado de TypeScript](https://hermes.dio.me/certificates/7VR7JOUE.pdf) · [Certificado do carrinho](https://hermes.dio.me/certificates/IBEREGDE.pdf)
 
