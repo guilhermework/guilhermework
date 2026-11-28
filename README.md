@@ -4,8 +4,8 @@
 </picture>
 
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/faixa-mobile.svg">
-  <img src="assets/faixa-desktop.svg" alt="Desenvolvimento Full Stack em formação · Aplicações web, APIs e cibersegurança · React, TypeScript, Node.js e Python · Prospect: tecnologia, desenvolvimento e marketing" width="1200">
+  <source media="(max-width: 600px)" srcset="assets/terminal-mobile.svg">
+  <img src="assets/terminal-desktop.svg" alt="Terminal animado: Guilherme Ferreira Duarte. React, TypeScript, Node.js, Python, Express, Fastify, FastAPI e MongoDB. Full Stack em formação e cibersegurança, 26 certificados DIO, inglês na Inglaterra. Prospect: empresa criada, organizando detalhes. Ao lado, um globo girando com a rota do Brasil à Inglaterra." width="1200">
 </picture>
 
 Estudo programação e desenvolvo projetos para colocar em prática o que aprendo. Tenho interesse em desenvolvimento web, APIs e cibersegurança.
@@ -91,3 +91,5 @@ Programação e desenvolvimento de aplicações, com estudos de Node.js, TypeScr
 [Certificado de API](https://hermes.dio.me/certificates/XMK5XAEH.pdf) · [Certificado de TypeScript](https://hermes.dio.me/certificates/7VR7JOUE.pdf) · [Certificado do carrinho](https://hermes.dio.me/certificates/IBEREGDE.pdf)
 
 [Ver a lista completa dos 26 certificados](certificados.md)
+
+<picture><img src="assets/mosaico.svg" alt="Mosaico de pixels alternando entre os nomes Guilherme e Prospect" width="1200"></picture>
