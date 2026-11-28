@@ -59,6 +59,11 @@ Estudo na Escola do Futuro e faço cursos pela DIO. Reúno aqui projetos de estu
   <img src="assets/prospect-banner.svg" alt="Logo da Prospect" width="1200">
 </a>
 
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/estrela-mobile.svg">
+  <img src="assets/estrela-desktop.svg" alt="Prospect: sua estrela brilhando como nunca antes" width="1200">
+</picture>
+
 A Prospect é a minha empresa. Ela já foi criada, e ainda estamos organizando alguns detalhes.
 
 **Tecnologia, desenvolvimento e marketing para negócios que querem crescer no digital.**
