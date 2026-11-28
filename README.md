@@ -41,16 +41,16 @@ Estudo na Escola do Futuro e faço cursos pela DIO. Reúno aqui projetos de estu
 
 ## Projetos em destaque
 
-**[TokArena](https://github.com/vortexot/TokLive)** — plataforma de minigames 3D interativos para LIVEs do TikTok. A demonstração funciona com dados e eventos simulados.<br>
-`React` · `TypeScript` · `Three.js` — [Ver demonstração](https://vortexot.github.io/TokLive/)
+**[TokArena](https://github.com/guilhermework/TokLive)** — plataforma de minigames 3D interativos para LIVEs do TikTok. A demonstração funciona com dados e eventos simulados.<br>
+`React` · `TypeScript` · `Three.js` — [Ver demonstração](https://guilhermework.github.io/TokLive/)
 
-**[MV Multimarcas](https://github.com/vortexot/sistemaMV)** — loja virtual com catálogo, carrinho, pedidos, área do cliente e painel administrativo.<br>
-`React` · `TypeScript` · `FastAPI` · `MongoDB` — [Ver a vitrine](https://vortexot.github.io/sistemaMV/)
+**[MV Multimarcas](https://github.com/guilhermework/sistemaMV)** — loja virtual com catálogo, carrinho, pedidos, área do cliente e painel administrativo.<br>
+`React` · `TypeScript` · `FastAPI` · `MongoDB` — [Ver a vitrine](https://guilhermework.github.io/sistemaMV/)
 
-**[Hospital São Lucas](https://github.com/vortexot/hospital)** — sistema de gestão hospitalar com atendimento, triagem, consulta médica e chamada em painel de TV.<br>
+**[Hospital São Lucas](https://github.com/guilhermework/hospital)** — sistema de gestão hospitalar com atendimento, triagem, consulta médica e chamada em painel de TV.<br>
 `JavaScript` · `Node.js` · `Express`
 
-**[API de Fórmula 1](https://github.com/vortexot/formula1)** — API de equipes, pilotos e carros, criada nos estudos de Node.js.<br>
+**[API de Fórmula 1](https://github.com/guilhermework/formula1)** — API de equipes, pilotos e carros, criada nos estudos de Node.js.<br>
 `TypeScript` · `Node.js` · `Fastify`
 
 ## Prospect
@@ -72,7 +72,7 @@ Trabalhamos com:
 - Estratégias para presença e crescimento online.
 - Empresas do 0 a 100: alavancagem para tirar o negócio do papel e fazê-lo avançar.
 
-[Conhecer o site da Prospect](https://prospect-site-tan.vercel.app) · [Ver o código do site](https://github.com/vortexot/prospect-site)
+[Conhecer o site da Prospect](https://prospect-site-tan.vercel.app) · [Ver o código do site](https://github.com/guilhermework/prospect-site)
 
 <picture><img src="assets/divisor.svg" alt="" width="100%"></picture>
 

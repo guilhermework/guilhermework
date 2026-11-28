@@ -33,7 +33,7 @@
 <rect x="0.5" y="0.5" width="1199" height="459" rx="16" fill="#12171e" stroke="#262d36"/>
 <rect x="48" y="0" width="1104" height="3" fill="url(#a)"/>
 <circle cx="30" cy="30" r="7" fill="#ff5f57"/><circle cx="54" cy="30" r="7" fill="#febc2e"/><circle cx="78" cy="30" r="7" fill="#28c840"/>
-<text class="s" x="104" y="36">guilherme@prospect: ~</text>
+<text class="s" x="104" y="36">guilhermework@prospect: ~</text>
 <path d="M1 52H780" stroke="#262d36"/>
 <g class="v0"><text class="t" x="40" y="94" style="fill:#1cd1ee">$</text><text class="t" x="70" y="94" textLength="90" lengthAdjust="spacingAndGlyphs">whoami</text><g clip-path="url(#term)"><rect class="c0" style="transform:translateX(90px)" x="70" y="70" width="735" height="32.4" fill="#12171e"/></g></g>
 <g class="v1"><text class="t" x="40" y="128" textLength="375" lengthAdjust="spacingAndGlyphs" style="fill:#8b98a7">Guilherme Ferreira Duarte</text></g>
