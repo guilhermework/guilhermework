@@ -46,8 +46,8 @@ Estudo na Escola do Futuro e faço cursos pela DIO. Reúno aqui projetos de estu
 **[TokArena](https://github.com/guilhermework/TokLive)** — plataforma de minigames 3D interativos para LIVEs do TikTok. A demonstração funciona com dados e eventos simulados.<br>
 `React` · `TypeScript` · `Three.js` — [Ver demonstração](https://guilhermework.github.io/TokLive/)
 
-**Loja de Moda Urbana** — loja virtual com catálogo, carrinho, pedidos, área do cliente e painel administrativo (projeto demonstrativo).<br>
-`React` · `TypeScript` · `FastAPI` · `MongoDB`
+**[Loja de Moda Urbana](https://github.com/guilhermework/loja-moda-urbana)** — loja virtual com catálogo, carrinho, pedidos, área do cliente e painel administrativo (projeto demonstrativo).<br>
+`React` · `TypeScript` · `FastAPI` · `MongoDB` — [Ver a vitrine](https://guilhermework.github.io/loja-moda-urbana/)
 
 **[Hospital São Lucas](https://github.com/guilhermework/hospital)** — sistema de gestão hospitalar com atendimento, triagem, consulta médica e chamada em painel de TV.<br>
 `JavaScript` · `Node.js` · `Express`
