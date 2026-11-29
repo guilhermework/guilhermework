@@ -100,6 +100,6 @@ Programação e desenvolvimento de aplicações, com estudos de Node.js, TypeScr
 
 [Certificado de API](https://hermes.dio.me/certificates/XMK5XAEH.pdf) · [Certificado de TypeScript](https://hermes.dio.me/certificates/7VR7JOUE.pdf) · [Certificado do carrinho](https://hermes.dio.me/certificates/IBEREGDE.pdf)
 
-[Ver a lista completa dos 26 certificados](certificados.md)
+**[Ver os 26 certificados em imagem](https://guilhermework.github.io/portfolio/#certificados)** · [Ver a lista completa com os PDFs](certificados.md)
 
 <picture><img src="assets/mosaico.svg" alt="Mosaico de pixels alternando entre os nomes Guilherme e Prospect" width="1200"></picture>
