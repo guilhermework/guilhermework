@@ -43,6 +43,9 @@ Estudo na Escola do Futuro e faço cursos pela DIO. Reúno aqui projetos de estu
 
 ## Projetos em destaque
 
+**[Mentiliza](https://github.com/guilhermework/mentiliza-app)** — assistente de inteligência artificial para Windows, com voz, modelo local, missões e prospecção de empresas. Em desenvolvimento.<br>
+`Tauri` · `React` · `TypeScript` · `Python` — [Ver a interface](https://guilhermework.github.io/portfolio/#mentiliza)
+
 **[TokArena](https://github.com/guilhermework/TokLive)** — plataforma de minigames 3D interativos para LIVEs do TikTok. A demonstração funciona com dados e eventos simulados.<br>
 `React` · `TypeScript` · `Three.js` — [Ver demonstração](https://guilhermework.github.io/TokLive/)
 
