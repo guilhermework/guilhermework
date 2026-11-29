@@ -10,6 +10,8 @@
 
 Estudo programação e desenvolvo projetos para colocar em prática o que aprendo. Tenho interesse em desenvolvimento web, APIs e cibersegurança.
 
+**[Ver meu portfólio](https://guilhermework.github.io/portfolio/)**
+
 ## Sobre mim
 
 Estudo na Escola do Futuro e faço cursos pela DIO. Reúno aqui projetos de estudo e aplicações que venho desenvolvendo, incluindo sistemas web, APIs e e-commerce.
